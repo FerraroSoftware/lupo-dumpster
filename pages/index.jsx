@@ -19,8 +19,8 @@ import { HomeFaq } from "@/components/site/home-faq";
 import { reviews, siteConfig } from "@/lib/site-config";
 import { useBooking } from "@/lib/use-booking";
 
-const title = "Dumpster Rental in Pasco County, FL | Lupo Dumpster Rentals";
-const description = `10, 15 & 20-yard dumpsters in Pasco County, often delivered same day. ${siteConfig.rating.value}★ from ${siteConfig.rating.countLabel} neighbors. Get a free quote: ${siteConfig.phone}.`;
+const title = "Dumpster Rental New Port Richey & Holiday, FL | Lupo";
+const description = `Local dumpster rental in New Port Richey, Holiday & all of Pasco County, often same day. ${siteConfig.rating.value}★ from ${siteConfig.rating.countLabel} neighbors. Free quote: ${siteConfig.phone}.`;
 
 export default function Home() {
   const { selectedSize, setSelectedSize, scrollToBooking, bookSize } = useBooking();

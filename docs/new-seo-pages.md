@@ -20,7 +20,7 @@ Legend: ✅ published · 🟨 in progress · ⬜ not started · ❓ needs decisi
 | Status | # | Month | URL | Tier | Primary keyword | Notes / evidence |
 | --- | --- | --- | --- | --- | --- | --- |
 | ⬜ | 1 | 1 | `/book` | Core | book a dumpster online | Online booking flow ([conversion.md §4](./conversion.md#4-pricing-calculator--booking-decisions)); noindex optional |
-| ⬜ | 2 | 1 | `/services/dumpster-rental-port-richey-fl` | T1 | dumpster rental Port Richey FL | Separate city from NPR; flagged in seo-updates C.8 #76 |
+| ✅ | 2 | 1 | `/services/dumpster-rental-port-richey-fl` | T1 | dumpster rental Port Richey FL | Separate city from NPR; flagged in seo-updates C.8 #76 |
 | ⬜ | 3 | 1 | `/services/estate-cleanout` | T1 | estate cleanout service | Blog post exists, no service page to convert it |
 | ⬜ | 4 | 1 | `/services/roofing-dumpster-rental` | T1 | roofing dumpster rental | `roofers-section` exists; roofing tear-off = repeat contractor revenue |
 | ⬜ | 5 | 2 | `/industries/roofers` | T1 | dumpster rental for roofers | Contractor character (brandscript §1); seo-updates C.8 #80 |
@@ -31,7 +31,7 @@ Legend: ✅ published · 🟨 in progress · ⬜ not started · ❓ needs decisi
 | ⬜ | 10 | 3 | `/blog/do-i-need-a-dumpster-permit-pasco-county` | R1 | dumpster permit Pasco County | seo-updates C.9 #86; feeds permit checklist lead magnet |
 | ⬜ | 11 | 3 | `/blog/10-vs-15-vs-20-yard-dumpster` | R1 | 10 vs 20 yard dumpster | seo-updates C.9 #87; comparison intent, distinct from the "what size" guide |
 | ⬜ | 12 | 3 | `/blog/how-long-can-you-keep-a-rental-dumpster` | R1 | how long can you keep a dumpster | seo-updates C.9 #88; needs confirmed rental period + extra-day fee |
-| ⬜ | 13 | 4 | `/services/dumpster-rental-tarpon-springs-fl` | T1 | dumpster rental Tarpon Springs | Named in seo-updates §8.1, no page; ❓ confirm served |
+| ✅ | 13 | 4 | `/services/dumpster-rental-tarpon-springs-fl` | T1 | dumpster rental Tarpon Springs | Named in seo-updates §8.1, no page; ❓ confirm served |
 | ⬜ | 14 | 4 | `/industries/realtors` | T2 | dumpster rental for realtors | seo-updates C.8 #82; listing-prep speed |
 | ⬜ | 15 | 4 | `/industries/property-managers` | T2 | property management junk removal | seo-updates C.8 #83; turnovers, recurring |
 | ⬜ | 16 | 4 | `/blog/hurricane-debris-cleanup-pasco-county` | R1 | hurricane debris cleanup Pasco | Seasonal; **publish by May** before hurricane season; refresh yearly |

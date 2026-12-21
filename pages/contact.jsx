@@ -4,6 +4,7 @@ import Seo from "@/components/Seo";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { BookingCard } from "@/components/site/booking-card";
 import { PageHero } from "@/components/site/page-hero";
+import heroImage from "@/public/dump2.webp";
 import { container, CtaBand, IconChip, PlanSteps } from "@/components/site/home-sections";
 import { FaqSection } from "@/components/site/faq-section";
 import { Highlight, SectionHeading } from "@/components/site/section-heading";
@@ -56,6 +57,7 @@ export default function Contact() {
       </Head>
 
       <PageHero
+        image={heroImage}
         eyebrow="Contact & booking"
         title={
           <>

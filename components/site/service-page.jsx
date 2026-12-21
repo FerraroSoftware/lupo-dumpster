@@ -190,11 +190,17 @@ function Values({ data }) {
   );
 }
 
-function Proof({ data }) {
-  const picked = (data.reviewNames || [])
-    .map((n) => reviews.find((r) => r.name === n))
-    .filter(Boolean);
-  const list = picked.length ? picked : reviews.slice(0, 3);
+// On junk pages, reviews tagged `service: "junk"` show first, and reviews that talk
+// about a dumpster are skipped unless the page opts in with `allowDumpsterReviews`.
+function Proof({ data, isJunk }) {
+  const fits = (r) => !isJunk || data.allowDumpsterReviews || r.service === "junk" || !/dumpster/i.test(r.text);
+  const named = (data.reviewNames || []).map((n) => reviews.find((r) => r.name === n)).filter(Boolean);
+  const ordered = [
+    ...(isJunk ? reviews.filter((r) => r.service === "junk") : []),
+    ...named,
+    ...reviews,
+  ];
+  const list = [...new Set(ordered)].filter(fits);
   return (
     <Section id="proof-title" tone="ink">
       <div className={container}>
@@ -379,9 +385,42 @@ function JunkPricing({ data }) {
   );
 }
 
+// Real job photos only. Each item: { before, after, beforeAlt, afterAlt, caption }.
+function BeforeAfter({ items = [] }) {
+  if (!items.length) return null;
+  return (
+    <Section id="before-after-title">
+      <div className={container}>
+        <SectionHeading id="before-after-title" eyebrow="Real jobs" title={<>Before <Highlight>&amp; After</Highlight></>} />
+        <div className="mt-14 grid gap-10 lg:grid-cols-2">
+          {items.map((job) => (
+            <figure key={job.before}>
+              <div className="grid grid-cols-2 gap-3">
+                {[
+                  ["Before", job.before, job.beforeAlt],
+                  ["After", job.after, job.afterAlt],
+                ].map(([label, src, alt]) => (
+                  <div key={label} className="relative overflow-hidden rounded-2xl" style={{ aspectRatio: "4 / 3" }}>
+                    <Image src={src} alt={alt} fill sizes="(min-width: 1024px) 25vw, 50vw" className="object-cover" />
+                    <span className="absolute left-3 top-3 rounded-full bg-ink/85 px-3 py-1 text-xs font-bold uppercase tracking-wider text-white">
+                      {label}
+                    </span>
+                  </div>
+                ))}
+              </div>
+              {job.caption && <figcaption className="mt-3 text-zinc-600">{job.caption}</figcaption>}
+            </figure>
+          ))}
+        </div>
+      </div>
+    </Section>
+  );
+}
+
 export function ItemsLists({ data = {} }) {
   const yes = data.accepted || acceptedItems;
   const no = data.notAccepted || prohibitedItems;
+  if (data.groups) return <GroupedItems data={data} no={no} />;
   return (
     <Section id="items-title">
       <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
@@ -431,6 +470,54 @@ export function ItemsLists({ data = {} }) {
   );
 }
 
+function GroupedItems({ data, no }) {
+  return (
+    <Section id="items-title">
+      <div className={container}>
+        <SectionHeading
+          id="items-title"
+          eyebrow={data.eyebrow || "What we take"}
+          title={<Titled parts={data.title || ["What We ", "Haul Away"]} />}
+          intro={data.intro || "If you can point to it, we can usually haul it. Here's what we take most often."}
+        />
+        <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {data.groups.map((g) => (
+            <div key={g.title} className="rounded-2xl border border-zinc-200 p-7">
+              <h3 className="font-display text-xl font-bold text-ink">{g.title}</h3>
+              <ul className="mt-4 space-y-2.5">
+                {g.items.map((item) => (
+                  <li key={item} className="flex gap-3 text-zinc-700">
+                    <Check aria-hidden className="mt-0.5 h-5 w-5 shrink-0 text-green-700" />
+                    {item}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+        <div className="mt-6 rounded-2xl bg-zinc-100 p-7">
+          <h3 className="font-display text-xl font-bold text-ink">{data.noTitle || "We can't take"}</h3>
+          <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2.5">
+            {no.map((item) => (
+              <li key={item} className="flex items-center gap-2 text-zinc-700">
+                <X aria-hidden className="h-5 w-5 shrink-0 text-brand-hover" />
+                {item}
+              </li>
+            ))}
+          </ul>
+          <p className="mt-5 text-sm text-zinc-600">
+            Not sure about something? Call or text{" "}
+            <a href={telHref} className="font-semibold text-ink underline underline-offset-4">
+              {siteConfig.phone}
+            </a>{" "}
+            {data.footnote || "and we'll tell you."}
+          </p>
+        </div>
+      </div>
+    </Section>
+  );
+}
+
 function Story({ data }) {
   return (
     <Section id="story-title" tone="zinc">
@@ -449,16 +536,25 @@ function Story({ data }) {
 const TOP_CITIES = [
   "New Port Richey",
   "Holiday",
+  "Port Richey",
+  "Tarpon Springs",
   "Trinity",
   "Hudson",
-  "Odessa",
   "Palm Harbor",
-  "Land O' Lakes",
-  "Wesley Chapel",
   "Spring Hill",
-  "Lutz",
-  "Dunedin",
   "Clearwater",
+  "Largo",
+  "Dunedin",
+  "Zephyrhills",
+  "Wesley Chapel",
+  "Land O' Lakes",
+  "Lutz",
+  "Brooksville",
+  "St. Petersburg",
+  "Pinellas Park",
+  "Seminole",
+  "Safety Harbor",
+  "Oldsmar",
 ];
 
 export function Areas({ label }) {
@@ -486,7 +582,20 @@ export function Areas({ label }) {
             </li>
           ))}
         </ul>
-        <p className="mt-10 text-center">
+        <p className="mt-8 text-center text-zinc-700">
+          Or browse by county:{" "}
+          {serviceAreas
+            .filter((a) => a.href)
+            .map((a, i, hubs) => (
+              <span key={a.href}>
+                <Link href={a.href} className="font-semibold text-ink underline underline-offset-4 hover:text-brand-hover">
+                  {a.county}
+                </Link>
+                {i < hubs.length - 1 ? ", " : "."}
+              </span>
+            ))}
+        </p>
+        <p className="mt-6 text-center">
           <Link href="/service-locations" className="inline-flex items-center gap-1.5 font-semibold text-brand-hover underline-offset-4 hover:underline">
             See every city we serve <ArrowRight aria-hidden className="h-4 w-4" />
           </Link>
@@ -629,7 +738,8 @@ export default function ServicePage({ data }) {
       <Stakes data={data.stakes} />
       <About data={data.about} />
       {isJunk ? <Values data={data.values || { title: ["Junk Removal Without ", "the Heavy Lifting"], items: junkValues }} /> : data.values ? <Values data={data.values} /> : <ValueProps reverse />}
-      <Proof data={data.proof} />
+      <BeforeAfter items={data.beforeAfter} />
+      <Proof data={data.proof} isJunk={isJunk} />
       <PlanSteps
         onBook={onPrimary}
         title={data.stepsTitle ? <Titled parts={data.stepsTitle} /> : isJunk ? <>Junk Gone in <Highlight>3 Easy Steps</Highlight></> : undefined}

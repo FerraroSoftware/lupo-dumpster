@@ -7,7 +7,7 @@ import { PageHero } from "@/components/site/page-hero";
 import { container, CtaBand, PlanSteps } from "@/components/site/home-sections";
 import { Highlight, SectionHeading } from "@/components/site/section-heading";
 import { serviceAreas, siteConfig, telHref } from "@/lib/site-config";
-import heroImage from "@/public/dumpster-rental-pasco-county.webp";
+import heroImage from "@/public/dumpster-trailer-1.webp";
 
 const cityCount = serviceAreas.reduce((n, a) => n + a.cities.length, 0);
 const title = "Dumpster Rental Service Areas in Tampa Bay, FL | Lupo";

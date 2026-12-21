@@ -6,7 +6,7 @@ import { fileURLToPath } from "node:url";
 import path from "node:path";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const { siteConfig, sizes, rental, acceptedItems, serviceAreas, navigation } = await import(
+const { siteConfig, sizes, rental, acceptedItems, prohibitedItems, serviceAreas, navigation } = await import(
   path.join(root, "lib/site-config.js")
 );
 
@@ -100,6 +100,18 @@ const lines = [
   `Every rental includes: ${rental.included.join("; ")}.`,
   "",
   `Common accepted materials: ${acceptedItems.join("; ")}. Call to confirm anything hazardous.`,
+  "",
+  `Not accepted: ${prohibitedItems.join("; ")}.`,
+  "",
+  "## Quick facts",
+  "",
+  "- **Equipment:** Low-profile dump trailers towed in by pickup truck, not roll-off containers. Walls are 3.5 to 5 feet high, and every trailer is set on protective boards.",
+  "- **Delivery:** Often same day. A day's notice usually gets you on the schedule, and farther towns may need more lead time.",
+  "- **Pricing:** No posted prices. Every rental starts with a free, upfront quote that covers delivery, pickup, and disposal up to the weight limit.",
+  "- **Bigger jobs:** For jobs larger than a 20-yard, we swap the trailer when it fills or drop a second one.",
+  "- **Permits:** A dumpster in the driveway usually doesn't need a permit. Street or right-of-way placement goes through the city (inside city limits) or the county (unincorporated areas). HOAs may have their own rules.",
+  "- **Who we serve:** Homeowners, contractors, roofers, property managers, and businesses.",
+  `- **Counties served:** ${serviceAreas.map((g) => g.county).join(", ")}, FL.`,
   "",
   "## Primary pages",
   "",

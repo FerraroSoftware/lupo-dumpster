@@ -63,6 +63,7 @@ const hoardingCleanup = {
   proof: {
     title: ["Families Who ", "Trusted Us With Home"],
     intro: "Clearing out a loved one's home is personal. Here's what families in our area have shared.",
+    allowDumpsterReviews: true,
     reviewNames: ["Owen R.", "Brian O.", "Joseph S."],
   },
   stepsTitle: ["A Calmer Cleanup in ", "3 Steps"],

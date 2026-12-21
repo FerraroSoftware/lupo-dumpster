@@ -61,7 +61,7 @@ export function HomeHero({ selectedSize, onSizeChange, onBook }) {
             id="hero-title"
             className="font-display text-5xl font-extrabold leading-[0.98] tracking-tight sm:text-6xl lg:text-7xl"
           >
-            Get Your Space Back with{" "}
+            Clear It All Out with{" "}
             <Highlight tone="dark">Dumpster Rental in Pasco County</Highlight>
           </h1>
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-zinc-200 md:text-xl">

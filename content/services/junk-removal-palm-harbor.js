@@ -1,4 +1,4 @@
-import { siteConfig } from "@/lib/site-config";
+import { junkItemGroups, siteConfig } from "@/lib/site-config";
 
 const junkRemovalPalmHarbor = {
   path: "/services/junk-removal-palm-harbor",
@@ -70,14 +70,19 @@ const junkRemovalPalmHarbor = {
   },
   items: {
     title: ["What We Haul ", "Away in Palm Harbor"],
-    intro: "Hazardous chemicals, pool chemicals, wet paint, and tires generally can't go. Ask if you're not sure.",
-    accepted: [
-      "Furniture, beds, and mattresses",
-      "Appliances and old electronics",
-      "Lanai and pool furniture",
-      "Garage and closet clutter",
-      "Hot tubs and exercise equipment",
-      "Small remodel and yard debris",
+    groups: [
+      {
+        title: "Most common in Palm Harbor",
+        items: [
+          "Furniture, beds, and mattresses",
+          "Appliances and old electronics",
+          "Lanai and pool furniture",
+          "Garage and closet clutter",
+          "Hot tubs and exercise equipment",
+          "Small remodel and yard debris",
+        ],
+      },
+      ...junkItemGroups.filter((g) => g.title !== "Electronics"),
     ],
   },
   story: {

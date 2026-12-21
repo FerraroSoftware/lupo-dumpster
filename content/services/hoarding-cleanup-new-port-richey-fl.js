@@ -68,6 +68,7 @@ const hoardingCleanupNewPortRichey = {
     title: ["Families Who ", "Trusted Us With Their Home"],
     intro:
       "Owen's family cleared 40 years of belongings after losing their father. Hard jobs like that are where we work hardest to get it right.",
+    allowDumpsterReviews: true,
     reviewNames: ["Owen R.", "Crystal D.", "Joseph S."],
   },
   pricing: {

@@ -1,4 +1,4 @@
-import { siteConfig } from "@/lib/site-config";
+import { junkItemGroups, siteConfig } from "@/lib/site-config";
 
 const junkRemoval = {
   path: "/services/junk-removal",
@@ -62,14 +62,7 @@ const junkRemoval = {
   },
   items: {
     title: ["What We ", "Haul Away"],
-    accepted: [
-      "Furniture, mattresses, and box springs",
-      "Appliances like fridges, washers, and dryers",
-      "Garage, attic, and shed clutter",
-      "Yard debris and old fencing",
-      "Remodel debris and old cabinets",
-      "Hot tubs, playsets, and exercise equipment",
-    ],
+    groups: junkItemGroups,
   },
   story: {
     eyebrow: "Junk removal in Pasco County, FL",

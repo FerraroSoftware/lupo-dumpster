@@ -25,6 +25,18 @@ Every rental includes: Delivery & pickup in our service area; Disposal & dump fe
 
 Common accepted materials: Household junk and furniture; Construction and remodel debris; Drywall, lumber, and flooring; Roofing shingles; Yard waste, branches, and palm fronds; Cabinets, fixtures, and old carpet. Call to confirm anything hazardous.
 
+Not accepted: Hazardous chemicals and solvents; Wet paint; Tires; Batteries and propane tanks; Medical waste.
+
+## Quick facts
+
+- **Equipment:** Low-profile dump trailers towed in by pickup truck, not roll-off containers. Walls are 3.5 to 5 feet high, and every trailer is set on protective boards.
+- **Delivery:** Often same day. A day's notice usually gets you on the schedule, and farther towns may need more lead time.
+- **Pricing:** No posted prices. Every rental starts with a free, upfront quote that covers delivery, pickup, and disposal up to the weight limit.
+- **Bigger jobs:** For jobs larger than a 20-yard, we swap the trailer when it fills or drop a second one.
+- **Permits:** A dumpster in the driveway usually doesn't need a permit. Street or right-of-way placement goes through the city (inside city limits) or the county (unincorporated areas). HOAs may have their own rules.
+- **Who we serve:** Homeowners, contractors, roofers, property managers, and businesses.
+- **Counties served:** Pasco County, Pinellas County, Hillsborough County, Hernando County, FL.
+
 ## Primary pages
 
 - [Home](https://www.lupodumpsterrentals.com/): Get a free dumpster quote online and see sizes and reviews.
@@ -42,6 +54,8 @@ Common accepted materials: Household junk and furniture; Construction and remode
 - [15-Yard Dumpster](https://www.lupodumpsterrentals.com/services/15-yard-dump-trailer)
 - [20-Yard Dumpster](https://www.lupodumpsterrentals.com/services/20-yard-dump-trailer)
 - [Construction Dumpsters](https://www.lupodumpsterrentals.com/services/construction-dumpster-rental)
+- [Roofing Dumpsters](https://www.lupodumpsterrentals.com/services/roofing-dumpster-rental)
+- [Commercial Dumpsters](https://www.lupodumpsterrentals.com/services/commercial-dumpster-rental)
 - [Dumpster Trailer Rental](https://www.lupodumpsterrentals.com/services/dumpster-trailer-rental)
 
 ## Junk Removal & Cleanouts
@@ -75,6 +89,7 @@ Common accepted materials: Household junk and furniture; Construction and remode
 ## Service area: Pasco County, FL
 
 - [Dumpster Rental in New Port Richey, FL](https://www.lupodumpsterrentals.com/services/dumpster-rental-new-port-richey-fl)
+- [Dumpster Rental in Port Richey, FL](https://www.lupodumpsterrentals.com/services/dumpster-rental-port-richey-fl)
 - [Dumpster Rental in Holiday, FL](https://www.lupodumpsterrentals.com/services/dumpster-rental-holiday-fl)
 - [Dumpster Rental in Trinity, FL](https://www.lupodumpsterrentals.com/services/dumpster-rental-trinity-fl)
 - [Dumpster Rental in Hudson, FL](https://www.lupodumpsterrentals.com/services/dumpster-rental-hudson-fl)
@@ -87,7 +102,9 @@ Common accepted materials: Household junk and furniture; Construction and remode
 
 ## Service area: Pinellas County, FL
 
+- [Dumpster Rental in Tarpon Springs, FL](https://www.lupodumpsterrentals.com/services/dumpster-rental-tarpon-springs-fl)
 - [Dumpster Rental in Palm Harbor, FL](https://www.lupodumpsterrentals.com/services/dumpster-rental-palm-harbor)
+- [Dumpster Rental in East Lake, FL](https://www.lupodumpsterrentals.com/services/dumpster-rental-east-lake-fl)
 - [Dumpster Rental in Dunedin, FL](https://www.lupodumpsterrentals.com/services/dumpster-rental-dunedin-fl)
 - [Dumpster Rental in Oldsmar, FL](https://www.lupodumpsterrentals.com/services/dumpster-rental-oldsmar-fl)
 - [Dumpster Rental in Safety Harbor, FL](https://www.lupodumpsterrentals.com/services/dumpster-rental-safety-harbor-fl)
@@ -117,6 +134,8 @@ Common accepted materials: Household junk and furniture; Construction and remode
 
 ## Guides
 
+- [Renting a Dumpster in Spring Hill, FL: A Local Guide](https://www.lupodumpsterrentals.com/blog/renting-a-dumpster-spring-hill-fl): How to rent a dumpster in Spring Hill and Hernando County: picking a size, permits, HOA rules, what affects the price, and how to get a free quote.
+- [Roll-Off Dumpster vs. Dump Trailer: Which to Rent?](https://www.lupodumpsterrentals.com/blog/roll-off-dumpster-vs-dump-trailer): Roll-off dumpster or dump trailer? Compare size, wall height, driveway fit, and loading for New Port Richey and Pasco County jobs, then get a free quote.
 - [Will a Dumpster Damage My Driveway? What to Know](https://www.lupodumpsterrentals.com/blog/will-a-dumpster-damage-my-driveway): Will a dumpster damage my driveway? How protective boards and low-profile dump trailers help, plus paver, new concrete, and placement tips.
 - [Snowbird Home Cleanout: Get Your Florida Home Ready](https://www.lupodumpsterrentals.com/blog/snowbird-home-cleanout-florida): A snowbird home cleanout checklist for Pasco County: clear the lanai, garage, and humidity-damaged items before arrival. Get a free dumpster quote.
 - [Hoarding Cleanup Help: How to Support a Loved One](https://www.lupodumpsterrentals.com/blog/how-to-help-a-loved-one-with-hoarding): Hoarding cleanup help for families: how to start with the relationship, handle safety, bring in support, and plan a respectful cleanup in Pasco County.
@@ -155,4 +174,4 @@ Common accepted materials: Household junk and furniture; Construction and remode
 
 ---
 
-Generated from site config on 2026-11-19.
+Generated from site config on 2026-12-21.

@@ -5,6 +5,7 @@ import Seo from "@/components/Seo";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { BookingCard } from "@/components/site/booking-card";
 import { PageHero } from "@/components/site/page-hero";
+import heroImage from "@/public/dump1.webp";
 import { container, CtaBand, SizeCards } from "@/components/site/home-sections";
 import { SizeQuiz } from "@/components/site/size-quiz";
 import { FaqSection } from "@/components/site/faq-section";
@@ -83,6 +84,7 @@ export default function DumpsterRentalPricing() {
       </Head>
 
       <PageHero
+        image={heroImage}
         eyebrow="Dumpster sizes & free quotes · Pasco County, FL"
         title={
           <>

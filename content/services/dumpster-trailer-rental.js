@@ -70,7 +70,7 @@ const dumpsterTrailerRental = {
   posts: [
     { title: "Dump Trailer Rental: How It Works and What It Costs", href: "/blog/dump-trailer-services-explained" },
     { title: "What Size Dumpster Do I Need?", href: "/blog/guide-to-roll-off-dumpster-trailers-choosing-the-right-size" },
-    { title: "How to Rent a Dumpster: Step-by-Step Tips", href: "/blog/how-to-rent-a-dumpster-tips-tricks-and-advice" },
+    { title: "Roll-Off Dumpster vs. Dump Trailer", href: "/blog/roll-off-dumpster-vs-dump-trailer" },
   ],
   faqTitle: ["Dumpster Trailer ", "FAQs"],
   faqs: [

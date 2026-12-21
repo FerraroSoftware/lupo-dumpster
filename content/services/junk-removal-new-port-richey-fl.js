@@ -1,4 +1,4 @@
-import { siteConfig } from "@/lib/site-config";
+import { junkItemGroups, siteConfig } from "@/lib/site-config";
 
 const junkRemovalNewPortRichey = {
   path: "/services/junk-removal-new-port-richey-fl",
@@ -71,14 +71,19 @@ const junkRemovalNewPortRichey = {
   },
   items: {
     title: ["What We Haul From ", "New Port Richey Homes"],
-    intro: "Hazardous chemicals, wet paint, and tires generally can't go. Ask if you're not sure.",
-    accepted: [
-      "Couches, recliners, beds, and dressers",
-      "Refrigerators, freezers, washers, and dryers",
-      "Garage, shed, and attic clutter",
-      "Patio and lanai furniture",
-      "Storm-damaged carpet, furniture, and belongings",
-      "Old hot tubs, playsets, and exercise equipment",
+    groups: [
+      {
+        title: "Most common in New Port Richey",
+        items: [
+          "Couches, recliners, beds, and dressers",
+          "Refrigerators, freezers, washers, and dryers",
+          "Garage, shed, and attic clutter",
+          "Patio and lanai furniture",
+          "Storm-damaged carpet, furniture, and belongings",
+          "Old hot tubs, playsets, and exercise equipment",
+        ],
+      },
+      ...junkItemGroups.filter((g) => g.title !== "Electronics"),
     ],
   },
   story: {

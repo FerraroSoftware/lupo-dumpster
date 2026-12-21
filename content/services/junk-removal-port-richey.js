@@ -1,4 +1,4 @@
-import { siteConfig } from "@/lib/site-config";
+import { junkItemGroups, siteConfig } from "@/lib/site-config";
 
 const junkRemovalPortRichey = {
   path: "/services/junk-removal-port-richey",
@@ -70,14 +70,19 @@ const junkRemovalPortRichey = {
   },
   items: {
     title: ["What We Haul ", "in Port Richey"],
-    intro: "Hazardous chemicals, wet paint, tires, and fuel generally can't go. Ask if you're not sure.",
-    accepted: [
-      "Furniture, mattresses, and box springs",
-      "Appliances, including old fridges and freezers",
-      "Storm-damaged carpet, drywall, and furniture",
-      "Patio furniture, grills, and lanai items",
-      "Shed and carport clutter",
-      "Old fishing gear, bikes, and outdoor equipment",
+    groups: [
+      {
+        title: "Most common in Port Richey",
+        items: [
+          "Furniture, mattresses, and box springs",
+          "Appliances, including old fridges and freezers",
+          "Storm-damaged carpet, drywall, and furniture",
+          "Patio furniture, grills, and lanai items",
+          "Shed and carport clutter",
+          "Old fishing gear, bikes, and outdoor equipment",
+        ],
+      },
+      ...junkItemGroups.filter((g) => g.title !== "Electronics"),
     ],
   },
   story: {
@@ -93,7 +98,7 @@ const junkRemovalPortRichey = {
   areaLabel: "Dumpster rental",
   related: [
     { name: "Junk Removal", href: "/services/junk-removal", text: "Full-service junk removal across Pasco County and nearby Tampa Bay communities." },
-    { name: "Local Dumpster Rental", href: "/services/dumpster-rental-new-port-richey-fl", text: "We deliver dumpsters to Port Richey from our New Port Richey service area. Free quote, no surprise fees." },
+    { name: "Local Dumpster Rental", href: "/services/dumpster-rental-port-richey-fl", text: "Rather load it yourself? We deliver dumpsters across Port Richey from our Holiday yard. Free quote, no surprise fees." },
     { name: "Appliance Removal", href: "/services/appliance-removal", text: "Old fridges, freezers, washers, and dryers carried out and recycled when possible." },
   ],
   posts: [

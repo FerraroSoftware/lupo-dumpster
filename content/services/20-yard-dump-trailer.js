@@ -73,7 +73,7 @@ const twentyYard = {
   },
   related: [
     { name: "15-Yard Dumpster", href: "/services/15-yard-dump-trailer", text: "Our most popular size, built for kitchen remodels, flooring, and move-outs." },
-    { name: "Construction Dumpster Rental", href: "/services/construction-dumpster-rental", text: "Reliable drop-offs and swaps for roofers, remodelers, and builders." },
+    { name: "Roofing Dumpsters", href: "/services/roofing-dumpster-rental", text: "Sizing by shingle weight and drops before tear-off day, for roofers and re-roofs." },
     { name: "Sizes & Free Quotes", href: "/dumpster-rental-pricing", text: "Compare sizes, see what's included, and get a free quote." },
   ],
   posts: [

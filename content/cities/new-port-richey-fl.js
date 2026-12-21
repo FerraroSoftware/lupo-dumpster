@@ -1,6 +1,8 @@
+import { siteConfig } from "@/lib/site-config";
+
 const newPortRichey = {
-  metaDescription:
-    "Dumpster rental in New Port Richey, FL from a local Holiday crew. 10, 15 & 20-yard dumpsters, with a free quote covering delivery, pickup & disposal.",
+  metaTitle: "New Port Richey Dumpster Rental, Often Same Day | Lupo",
+  metaDescription: `Dumpster rental in New Port Richey from a family crew 15 minutes away. 10, 15 & 20-yard sizes. ${siteConfig.rating.value}★ on Google. Free quote: ${siteConfig.phone}.`,
   keywords: [
     "dumpster rental New Port Richey",
     "New Port Richey dumpster rental",

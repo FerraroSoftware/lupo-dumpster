@@ -1,8 +1,8 @@
 import { siteConfig } from "@/lib/site-config";
 
 const holiday = {
-  metaDescription:
-    "Dumpster rental in Holiday, FL from the family team based right here. 10, 15 & 20-yard dumpsters, with a free quote that builds in pickup and disposal.",
+  metaTitle: "Holiday, FL Dumpster Rental From Our Local Yard | Lupo",
+  metaDescription: `Dumpster rental in Holiday, FL from the family team based on Andrea Dr. 10, 15 & 20-yard sizes, often same day. ${siteConfig.rating.value}★ on Google. Free quote.`,
   keywords: [
     "dumpster rental Holiday FL",
     "Holiday dumpster rental",

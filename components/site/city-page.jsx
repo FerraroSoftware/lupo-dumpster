@@ -11,7 +11,7 @@ import { FaqSection } from "./faq-section";
 import { Highlight, SectionHeading } from "./section-heading";
 import { Titled } from "./service-page";
 import { getNearbyLinks } from "@/lib/cities";
-import { getSize, prohibitedItems, reviews, siteConfig, sizes } from "@/lib/site-config";
+import { getSize, prohibitedItems, reviews, serviceAreas, siteConfig, sizes } from "@/lib/site-config";
 import { useBooking } from "@/lib/use-booking";
 import { cn } from "@/lib/utils";
 
@@ -32,10 +32,22 @@ const otherServices = [
   { name: "Junk removal", href: "/services/junk-removal" },
   { name: "Construction dumpsters", href: "/services/construction-dumpster-rental" },
   { name: "Estate & hoarding cleanup", href: "/services/hoarding-cleanup" },
-  { name: "Roofing dumpsters", href: "/services/20-yard-dump-trailer" },
+  { name: "Roofing dumpsters", href: "/services/roofing-dumpster-rental" },
+  { name: "Commercial dumpsters", href: "/services/commercial-dumpster-rental" },
   { name: "Yard waste removal", href: "/services/yard-waste-removal" },
   { name: "Appliance removal", href: "/services/appliance-removal" },
 ];
+
+// Town-specific service pages that replace the generic link in "More Services in {place}".
+const localServices = {
+  "new-port-richey-fl": {
+    "Junk removal": "/services/junk-removal-new-port-richey-fl",
+    "Estate & hoarding cleanup": "/services/hoarding-cleanup-new-port-richey-fl",
+    "Appliance removal": "/services/appliance-removal-new-port-richey-fl",
+  },
+  "port-richey-fl": { "Junk removal": "/services/junk-removal-port-richey" },
+  "palm-harbor": { "Junk removal": "/services/junk-removal-palm-harbor" },
+};
 
 const anchorVariants = [
   (n) => `Dumpster rental in ${n}`,
@@ -111,6 +123,10 @@ export default function CityPage({ city, content }) {
   const description = content.metaDescription;
   const nearby = getNearbyLinks(city).filter((n) => n.href !== path);
   const isNpr = city.urlSlug === NPR_SLUG;
+  const area = serviceAreas.find((a) => a.county === county);
+  const countyHub = !city.isCountyPage && area?.href ? area.href : null;
+  const areaTowns = city.isCountyPage ? (area ? area.cities : serviceAreas.flatMap((a) => a.cities)) : [];
+  const services = otherServices.map((s) => ({ ...s, href: localServices[city.urlSlug]?.[s.name] || s.href }));
   const mapSrc = `https://www.google.com/maps?q=${encodeURIComponent(`${place}, FL`)}&output=embed`;
   const faqs = [...(content.localFaqs || []), ...sharedFaqs(place, county, city.countyPermitPhone, content.localFaqs)];
 
@@ -317,7 +333,7 @@ export default function CityPage({ city, content }) {
               More Services in {place}
             </h2>
             <ul className="mt-6 grid gap-3 sm:grid-cols-2">
-              {otherServices.map((s) => (
+              {services.map((s) => (
                 <li key={s.href}>
                   <Link href={s.href} className="flex items-center justify-between rounded-xl bg-white px-4 py-3 font-semibold text-ink hover:text-brand-hover">
                     {s.name} in {place}
@@ -335,8 +351,36 @@ export default function CityPage({ city, content }) {
             </p>
           </div>
           <div>
+            {areaTowns.length > 0 && (
+              <>
+                <h2 className="font-display text-3xl font-bold text-ink md:text-4xl">Towns We Serve in {place}</h2>
+                <ul className="mb-10 mt-6 flex flex-wrap gap-2">
+                  {areaTowns.map((c) => (
+                    <li key={c.href}>
+                      <Link
+                        href={c.href}
+                        className="inline-flex min-h-[44px] items-center gap-1.5 rounded-full border border-zinc-300 bg-white px-4 text-sm font-semibold text-ink hover:border-brand hover:text-brand-hover"
+                      >
+                        <MapPin aria-hidden className="h-4 w-4 text-brand" />
+                        Dumpster rental in {c.name}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </>
+            )}
             <h2 className="font-display text-3xl font-bold text-ink md:text-4xl">Nearby Areas We Serve</h2>
             <ul className="mt-6 flex flex-wrap gap-2">
+              {countyHub && (
+                <li>
+                  <Link
+                    href={countyHub}
+                    className="inline-flex min-h-[44px] items-center gap-1.5 rounded-full bg-ink px-4 text-sm font-semibold text-white hover:bg-brand"
+                  >
+                    <MapPin aria-hidden className="h-4 w-4" /> Dumpster rental across {county}
+                  </Link>
+                </li>
+              )}
               {!isNpr && (
                 <li>
                   <Link

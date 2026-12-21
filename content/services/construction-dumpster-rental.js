@@ -12,7 +12,6 @@ const constructionDumpsterRental = {
   keywords: [
     "construction dumpster rental",
     "construction dumpster Pasco County",
-    "roofing dumpster rental",
     "contractor dumpster rental",
     "remodel dumpster rental",
   ],
@@ -80,9 +79,9 @@ const constructionDumpsterRental = {
     ],
   },
   related: [
-    { name: "20-Yard Dumpster", href: "/services/20-yard-dump-trailer", text: "Our largest trailer, the usual pick for roof tear-offs and big remodels." },
+    { name: "Roofing Dumpsters", href: "/services/roofing-dumpster-rental", text: "Tear-off day planning, sizing by shingle weight, and drops before the crew arrives." },
     { name: "Construction Debris Removal", href: "/services/construction-debris-removal", text: "Rather have our crew load it? We'll haul the debris pile for you." },
-    { name: "Sizes & Free Quotes", href: "/dumpster-rental-pricing", text: "Compare every size, see what's included, and get a quote." },
+    { name: "Commercial Dumpsters", href: "/services/commercial-dumpster-rental", text: "Store remodels, office cleanouts, and unit turnovers, with drops planned around your hours." },
   ],
   posts: [
     { title: "What Size Dumpster Do I Need?", href: "/blog/guide-to-roll-off-dumpster-trailers-choosing-the-right-size" },
